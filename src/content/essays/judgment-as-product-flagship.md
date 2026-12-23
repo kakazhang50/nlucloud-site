@@ -1,6 +1,6 @@
 ---
 title: "Judgment-as-Product: Why Value Completes at Human Authorization"
-description: "Under generative abundance, value no longer completes at the moment of output. It completes when a human actor selects, validates, adopts, and stands behind a specific choice."
+description: "AI can generate many outputs. Judgment-as-Product explains how human selection, validation, adoption, and responsibility turn material into a product."
 pubDate: 2026-01-01
 category: ai-cognition
 sourcePaper: judgment-as-product
@@ -147,6 +147,8 @@ Someone must decide that this output is accurate enough, appropriate enough, ali
 That decision is not a minor finishing step.
 
 It is the act that turns possibility into commitment.
+
+Suppose a designer generates five AI images for a book cover. Each has an imperfection, and generating a flawless alternative may take more time than the improvement is worth. The designer uses professional aesthetic judgment, technical skill, and an understanding of how the image will fit the finished layout to decide which image is usable. Taking responsibility for the remaining imperfection is part of that judgment. Once the designer commits the selected image to the cover, it changes status: it becomes part of the product. The other four remain candidate materials.
 
 ## From generation to judgment
 
