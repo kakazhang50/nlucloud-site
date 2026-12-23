@@ -1,6 +1,6 @@
 ---
 title: "The Human Cost of Waiting for AI: From Experience to Structure"
-description: "Waiting for AI is not free time. It is suspended attention with cognitive, emotional, and structural cost."
+description: "The AI Waiting Tax explains how waiting for AI keeps attention suspended, creating cognitive, emotional, and structural costs even when outputs save time."
 pubDate: 2026-04-01
 category: ai-life
 sourcePaper: ai-waiting-tax
@@ -109,8 +109,6 @@ The user may feel that the interaction was useful.
 The organization may count the output as efficient.
 
 But inside that efficiency, small fragments of human attention may have been consumed by waiting.
-
-The central claim is simple:
 
 This does not mean every delay is harmful. Some delays are harmless. Some are acceptable. Some may even create useful pacing if the user understands what is happening and can shift attention safely.
 
